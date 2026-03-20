@@ -1,4 +1,4 @@
-# MakeMyTrip Clone - Travel Booking Platform
+# Travel Booking Platform
 
 A full-stack travel booking platform inspired by MakeMyTrip, built with HTML, CSS, JavaScript, Node.js, and MongoDB.
 
