@@ -4,8 +4,9 @@ import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom'
 import { useMovieInteractions } from '../context/MovieInteractionContext'
 import ImageCropper from '../components/ImageCropper'
+import { API_BASE_URL } from '../config/api'
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = API_BASE_URL;
 const TMDB_IMAGE_BASE = 'https://image.tmdb.org/t/p/w500';
 
 /**

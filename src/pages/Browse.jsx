@@ -4,9 +4,9 @@ import { useAuth } from '../context/AuthContext'
 import SearchBar from '../components/SearchBar'
 import MovieCard from '../components/MovieCard'
 import PopularMovies from '../components/PopularMovies'
-import { OMDB_API_KEY, OMDB_BASE_URL } from '../config/api'
+import { OMDB_API_KEY, OMDB_BASE_URL, API_BASE_URL } from '../config/api'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 
 // Genre color palette
 const GENRE_COLORS = {

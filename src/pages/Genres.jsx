@@ -2,9 +2,10 @@ import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useAuth } from '../context/AuthContext'
 import { useNavigate } from 'react-router-dom'
+import { API_BASE_URL } from '../config/api'
 import './Genres.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 const TMDB_IMAGE_BASE = 'https://image.tmdb.org/t/p/w500'
 
 /**
