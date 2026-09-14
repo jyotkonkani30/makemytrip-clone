@@ -161,7 +161,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - Inspired by MakeMyTrip's user interface
 - Built as a learning project to understand full-stack development
-- Created by Jyot and Mahin
+- Created by Jyot Konkani
 
 ## 📞 Contact
 
